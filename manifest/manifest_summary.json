@@ -1,0 +1,13 @@
+{
+  "sample_directories": 6,
+  "paired_samples": 6,
+  "usable_pairs": 19,
+  "errors": 0,
+  "warnings": 47,
+  "inputs_dir": "/projects/illinois/eng/bioe/liuy46/Liu_NCSA_CCIL_project/wge2/inputs",
+  "output_dir": "/projects/illinois/eng/bioe/liuy46/Liu_NCSA_CCIL_project/wge2/manifest",
+  "status": "inventory_complete",
+  "path_base": "absolute",
+  "tiff_series": 0,
+  "pixel_size_override_um": null
+}

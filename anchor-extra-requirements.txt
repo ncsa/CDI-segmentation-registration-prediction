@@ -1,0 +1,2 @@
+# Add to the existing palom environment after installing CUDA-enabled PyTorch.
+kornia==0.7.3

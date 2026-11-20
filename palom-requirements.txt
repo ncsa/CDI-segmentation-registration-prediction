@@ -1,0 +1,9 @@
+palom==2026.4.1
+numpy==1.26.4
+scikit-image==0.19.3
+tifffile==2024.7.2
+zarr==2.18.3
+numcodecs==0.13.1
+opencv-python-headless==4.11.0.86
+imagecodecs==2024.12.30
+Pillow>=10,<13

@@ -1,0 +1,45 @@
+{
+  "model": "affine",
+  "matrix": [
+    [
+      0.10246086981712502,
+      0.994266307969569,
+      -60.70219604257592
+    ],
+    [
+      0.9949130259907538,
+      -0.10418140762458473,
+      73.70102971937688
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "score": 12.794503469692241,
+  "check_inliers": 51,
+  "fit_inliers": 162,
+  "check_fraction": 0.8095238095238095,
+  "occupied_cells": 16,
+  "check_median_px": 1.8505983469351235,
+  "candidate": "shape_seed_0",
+  "coordinate_system": "Downloaded PNG thumbnail pixels only; DO NOT apply this matrix to original TIFF coordinates",
+  "method": "SIFT anchors in shape-proposed windows; CPU test; no full-resolution local refinement",
+  "input_previews": {
+    "qpi": {
+      "path": "/Users/weihaoge/Work/test-codes/coordinate_check/001_AA21219-1_ROI1_qpi_original.png",
+      "size_wh": [
+        1755,
+        1668
+      ]
+    },
+    "he": {
+      "path": "/Users/weihaoge/Work/test-codes/coordinate_check/001_AA21219-1_ROI1_he_original.png",
+      "size_wh": [
+        1620,
+        1781
+      ]
+    }
+  }
+}

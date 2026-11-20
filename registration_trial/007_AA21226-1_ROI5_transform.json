@@ -1,0 +1,61 @@
+{
+  "model": "global_affine_only",
+  "direction": "HE_xy_to_QPI_xy",
+  "matrix": [
+    [
+      1.0032412725675066,
+      0.046714531313822985,
+      -980.8410591142233
+    ],
+    [
+      -0.06678150032633637,
+      1.0077601532776075,
+      2403.3736754393867
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "thumbnail_matrix": [
+    [
+      1.0032412725675066,
+      0.046714531313822985,
+      -122.58327672507983
+    ],
+    [
+      -0.06678150032633637,
+      1.0077601532776075,
+      300.3958875905895
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "inliers": 30,
+  "candidate_matches": 88,
+  "qpi_shape_yx": [
+    15041,
+    12985
+  ],
+  "he_shape_yx": [
+    12957,
+    14167
+  ],
+  "physical_pixel_size_um": null,
+  "review_status": "unreviewed",
+  "thumbnail_mean_pool_factors": {
+    "qpi": 8,
+    "he": 8
+  },
+  "registration_channel": "HE green; QPI percentile display stretch",
+  "versions": {
+    "palom": "2026.4.1",
+    "numpy": "1.26.4",
+    "tifffile": "2024.7.2",
+    "zarr": "2.18.3"
+  }
+}

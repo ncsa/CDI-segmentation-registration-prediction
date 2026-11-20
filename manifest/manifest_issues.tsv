@@ -1,0 +1,52 @@
+severity	sample_id	roi_id	path	message
+WARNING	AA21219-1	ROI1		QPI/H&E dimensions differ: QPI=33363x31700, HE=30780x33840; pair retained; coordinate mapping unresolved
+WARNING	AA21219-1	ROI1		Common pixel size unavailable or inconsistent; use modality-specific metadata; no scale inferred
+WARNING	AA21219-1	ROI2		QPI/H&E dimensions differ: QPI=29153x29378, HE=30000x28470; pair retained; coordinate mapping unresolved
+WARNING	AA21219-1	ROI2		Common pixel size unavailable or inconsistent; use modality-specific metadata; no scale inferred
+WARNING	AA21219-1	ROI2		TIFF resolution may describe display/printing; verify physical scale before micron-based scoring
+WARNING	AA21219-1	ROI3		QPI/H&E dimensions differ: QPI=7942x8923, HE=7399x6936; pair retained; coordinate mapping unresolved
+WARNING	AA21219-1	ROI3		Common pixel size unavailable or inconsistent; use modality-specific metadata; no scale inferred
+WARNING	AA21219-1	ROI3		TIFF resolution may describe display/printing; verify physical scale before micron-based scoring
+WARNING	AA21226-1	ROI1		QPI/H&E dimensions differ: QPI=17927x13941, HE=17335x13391; pair retained; coordinate mapping unresolved
+WARNING	AA21226-1	ROI1		Common pixel size unavailable or inconsistent; use modality-specific metadata; no scale inferred
+WARNING	AA21226-1	ROI1		TIFF resolution may describe display/printing; verify physical scale before micron-based scoring
+WARNING	AA21226-1	ROI2		QPI/H&E dimensions differ: QPI=23119x16185, HE=23608x13402; pair retained; coordinate mapping unresolved
+WARNING	AA21226-1	ROI2		Common pixel size unavailable or inconsistent; use modality-specific metadata; no scale inferred
+WARNING	AA21226-1	ROI3		Unpaired ROI excluded; missing qpi
+WARNING	AA21226-1	ROI4		QPI/H&E dimensions differ: QPI=16880x17138, HE=17466x14983; pair retained; coordinate mapping unresolved
+WARNING	AA21226-1	ROI4		Common pixel size unavailable or inconsistent; use modality-specific metadata; no scale inferred
+WARNING	AA21226-1	ROI5		QPI/H&E dimensions differ: QPI=12985x15041, HE=14167x12957; pair retained; coordinate mapping unresolved
+WARNING	AA21226-1	ROI5		Common pixel size unavailable or inconsistent; use modality-specific metadata; no scale inferred
+WARNING	AA21226-1	ROI6		QPI/H&E dimensions differ: QPI=16406x17192, HE=17375x13218; pair retained; coordinate mapping unresolved
+WARNING	AA21226-1	ROI6		Common pixel size unavailable or inconsistent; use modality-specific metadata; no scale inferred
+WARNING	AA21226-1	ROI6		TIFF resolution may describe display/printing; verify physical scale before micron-based scoring
+WARNING	AA21226-1	ROI7		QPI/H&E dimensions differ: QPI=12836x16642, HE=14172x12976; pair retained; coordinate mapping unresolved
+WARNING	AA21226-1	ROI7		Common pixel size unavailable or inconsistent; use modality-specific metadata; no scale inferred
+WARNING	AA21226-1	ROI8		Unpaired ROI excluded; missing he
+WARNING	AA21248_1	ROI1		QPI/H&E dimensions differ: QPI=13327x10859, HE=13068x8146; pair retained; coordinate mapping unresolved
+WARNING	AA21248_1	ROI1		Common pixel size unavailable or inconsistent; use modality-specific metadata; no scale inferred
+WARNING	AA21248_1	ROI2		QPI/H&E dimensions differ: QPI=17295x14043, HE=17069x11690; pair retained; coordinate mapping unresolved
+WARNING	AA21248_1	ROI2		Common pixel size unavailable or inconsistent; use modality-specific metadata; no scale inferred
+WARNING	AA21248_1	ROI3		QPI/H&E dimensions differ: QPI=17419x15473, HE=17564x14691; pair retained; coordinate mapping unresolved
+WARNING	AA21248_1	ROI3		Common pixel size unavailable or inconsistent; use modality-specific metadata; no scale inferred
+WARNING	AA21249-1	ROI1		QPI/H&E dimensions differ: QPI=30067x27512, HE=20444x26724; pair retained; coordinate mapping unresolved
+WARNING	AA21249-1	ROI1		Common pixel size unavailable or inconsistent; use modality-specific metadata; no scale inferred
+WARNING	AA21249-1	ROI2		QPI/H&E dimensions differ: QPI=24069x27281, HE=26651x26592; pair retained; coordinate mapping unresolved
+WARNING	AA21249-1	ROI2		Common pixel size unavailable or inconsistent; use modality-specific metadata; no scale inferred
+WARNING	AA21251-1	ROI1		QPI/H&E dimensions differ: QPI=13919x9200, HE=10779x12720; pair retained; coordinate mapping unresolved
+WARNING	AA21251-1	ROI1		Common pixel size unavailable or inconsistent; use modality-specific metadata; no scale inferred
+WARNING	AA21251-1	ROI1		TIFF resolution may describe display/printing; verify physical scale before micron-based scoring
+WARNING	AA21251-1	ROI2		QPI/H&E dimensions differ: QPI=10540x3041, HE=7343x6647; pair retained; coordinate mapping unresolved
+WARNING	AA21251-1	ROI2		Common pixel size unavailable or inconsistent; use modality-specific metadata; no scale inferred
+WARNING	AA21251-1	ROI2		TIFF resolution may describe display/printing; verify physical scale before micron-based scoring
+WARNING	AA21251-1	ROI3		QPI/H&E dimensions differ: QPI=7503x6798, HE=4385x10600; pair retained; coordinate mapping unresolved
+WARNING	AA21251-1	ROI3		Common pixel size unavailable or inconsistent; use modality-specific metadata; no scale inferred
+WARNING	AA21251-1	ROI3		TIFF resolution may describe display/printing; verify physical scale before micron-based scoring
+INFO	AA21254-1		/projects/illinois/eng/bioe/liuy46/Liu_NCSA_CCIL_project/wge2/inputs/AA21254-1/QPI/AA21254-1_ROI1_L405.tif	Excluded wavelength image
+INFO	AA21254-1		/projects/illinois/eng/bioe/liuy46/Liu_NCSA_CCIL_project/wge2/inputs/AA21254-1/QPI/AA21254-1_ROI1_L477.tif	Excluded wavelength image
+INFO	AA21254-1		/projects/illinois/eng/bioe/liuy46/Liu_NCSA_CCIL_project/wge2/inputs/AA21254-1/QPI/AA21254-1_ROI2_L405.tif	Excluded wavelength image
+INFO	AA21254-1		/projects/illinois/eng/bioe/liuy46/Liu_NCSA_CCIL_project/wge2/inputs/AA21254-1/QPI/AA21254-1_ROI2_L477.tif	Excluded wavelength image
+WARNING	AA21254-1	ROI1		QPI/H&E dimensions differ: QPI=26179x24613, HE=19767x14935; pair retained; coordinate mapping unresolved
+WARNING	AA21254-1	ROI1		TIFF resolution may describe display/printing; verify physical scale before micron-based scoring
+WARNING	AA21254-1	ROI2		QPI/H&E dimensions differ: QPI=17037x18596, HE=25087x22849; pair retained; coordinate mapping unresolved
+WARNING	AA21254-1	ROI2		TIFF resolution may describe display/printing; verify physical scale before micron-based scoring
